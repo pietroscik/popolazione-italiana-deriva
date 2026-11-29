@@ -101,7 +101,7 @@ def plot_mappa_pstr():
                 textcoords="offset points", va="top", fontsize=8, color="#555")
     ax.set_xlabel("TFR (F)")
     ax.set_ylabel("ΔF annuo implicito")
-    ax.set_title("Mappa implicita PSTR sul panel NUTS-2 (modello base, regime ad anno base)")
+    ax.set_title("Mappa implicita PSTR — panel NUTS-2, regime ad anno base", fontsize=11)
     ax.set_xlim(0.4, 3.0)
     fig.tight_layout()
     fig.savefig(FIG / "mappa_pstr.png", dpi=150)
@@ -117,7 +117,7 @@ def plot_traiettoria():
         ("A: TFR 1,18, saldo +280k", 1.0, 280_000.0, "#2166ac"),
         ("B: TFR 1,14, saldo +70k", 1.14 / 1.18, 70_000.0, "#b2182b"),
         ("D: TFR 1,18, saldo 0", 1.0, 0.0, "#8c510a"),
-        ("C: TFR 1,18, saldo +617k (break-even)", 1.0, 617_000.0, "#1b7837"),
+        ("C: TFR 1,18, saldo +616k (break-even)", 1.0, 616_000.0, "#1b7837"),
     ]
     fig, ax = plt.subplots(figsize=(8, 4.6))
     for nome, scala, saldo, colore in scenari:
