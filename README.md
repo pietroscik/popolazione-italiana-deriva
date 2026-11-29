@@ -158,8 +158,8 @@ La documentazione dettagliata si trova in [docs/](docs/):
 - [17_ltc_capitolo5_montecarlo.md](docs/17_ltc_capitolo5_montecarlo.md) — modello attuariale probabilistico: severità, sesso, Monte Carlo, PV e scenari di longevità
 - [18_lotka_sensitivity.md](docs/18_lotka_sensitivity.md) — Lotka integrale esatto (r = ln λ₁ alla sesta cifra) e sensitivity sistematica OAT (tornado su C₂₀₅₆)
 - [19_leslie_regionale.md](docs/19_leslie_regionale.md) — Leslie regionalizzata per ripartizione con mortalità provinciale aggregata; spotlight Sardegna dentro la soglia di non ritorno
-- [20_audit_finale.md](docs/20_audit_finale.md) — audit di consolidamento
-- [21_migrazione_osservata.md](docs/21_migrazione_osservata.md) — migrazione netta osservata per età (v1.2): family-shaped, break-even ~481k su quattro livelli (matematico, computazionale, statistico, riproducibilità) con i due bug corretti e la batteria di robustezza
+- [20_audit_finale.md](docs/20_audit_finale.md) — audit di consolidamento della v1.1.0 (ARCHIVIO STORICO: le claim econometriche IV/gamma sono superate dalla v1.2.0)
+- [21_migrazione_osservata.md](docs/21_migrazione_osservata.md) — migrazione netta osservata per età (v1.2): profilo family-shaped, break-even ~481k (vs 616k sintetico)
 
 Bozza del working paper in inglese: [paper/draft.md](paper/draft.md) — *Escaping the Low Fertility Trap*.
 
@@ -169,4 +169,4 @@ Distribuito con [Licenza MIT](LICENSE).
 
 ## Citazione
 
-Pietro Maietta (2026). *popolazione-italiana-deriva v1.1.0*. Zenodo. DOI versione: [10.5281/zenodo.24460968](https://doi.org/10.5281/zenodo.24460968) — DOI concettuale (tutte le versioni): [10.5281/zenodo.24460967](https://doi.org/10.5281/zenodo.24460967). Metadati completi in [CITATION.cff](CITATION.cff).
+Pietro Maietta (2026). *popolazione-italiana-deriva v1.2.2*. Zenodo. DOI concettuale (punta sempre all’ultima versione): [10.5281/zenodo.24460967](https://doi.org/10.5281/zenodo.24460967); il DOI versione della release corrente verra’ agganciato qui appena Zenodo lo pubblica (l’ultimo mintato e’ quello della v1.1.0: 10.5281/zenodo.24460968). Metadati completi in [CITATION.cff](CITATION.cff).
