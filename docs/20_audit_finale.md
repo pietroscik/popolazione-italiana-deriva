@@ -1,5 +1,7 @@
 # Audit finale di consolidamento (v1.1.0) — quattro livelli
 
+> ⚠️ **ARCHIVIO STORICO — AUDIT DELLA v1.1.0.** Questo documento fotografa lo stato al termine del ciclo di consolidamento v1.1.0. Le affermazioni econometriche qui riportate (in particolare "γ̂ > 0 in ogni specificazione" e l'assetto IV con strumento "t-15") sono state **superate dalla v1.2.0**: lo strumento era in realtà un DR a t-30 (bug corretto, docs/13 §5.5) e con i lag corretti il segno di γ̂ NON è identificato in modo robusto nell'era corrente (docs/13 §5.5-5.6). Per l'audit valido dell'intero repository fare riferimento ai §5.5-5.7 di docs/13, a docs/16 §3-bis, a docs/21 e alla release v1.2.0. Il documento resta qui come record del processo.
+
 > Audit del ciclo bug → test → rerun → baseline → robustezza → data-vintage → docs. Ogni affermazione rimanda a un test o a un report eseguito.
 
 ## Livello 1 — Matematico
